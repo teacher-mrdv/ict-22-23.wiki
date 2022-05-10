@@ -16,3 +16,14 @@ for sides in range(4): # equivalent in exam: repeat 4
     bob.forward(50)
     bob.left(90)
 ```
+Then, we tried to draw a [right triangle](https://github.com/teacher-mrdv/ict-g2-22/blob/main/python/turtle/triangle.py). Our repetition did not work as the hypothenuse is longer than the other sides, so we had to calculate the length of the hypotenuse if the sides are 100 long (141.42). We do not really care about the units here, they could be millimetres, pixels, steps, etc.
+
+Finally, we wrote code to draw a hexagon and an octagon. How could we draw any similar [polygon](https://github.com/teacher-mrdv/ict-g2-22/blob/main/python/turtle/polygons.py)? By drawing the sides and the exterior angle would be 360/sides:
+```python
+sides = 8
+length= 40
+
+for s in range(sides):
+    bob.forward(length)
+    bob.right(360/sides)
+```
