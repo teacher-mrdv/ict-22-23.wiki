@@ -29,4 +29,6 @@ for s in range(sides):
 ```
 If you dig deepen in this repository, you will find further examples of a 5 point star and a spiral. Think of other shapes and how to draw them, like rectangles, different types of triangles, circles, and perhaps drawing your name on the screen with the turtle?
 
+You may also want to take [this quiz](https://quizizz.com/admin/quiz/5ea6829d65da00001b7dfa45/igcse-ict-turtle-graphics), too.
+
 Back [Home](https://github.com/teacher-mrdv/ict-g2-22/wiki)?
