@@ -4,4 +4,4 @@ This [github repository](https://github.com/teacher-mrdv/ict-g2-22/) contains co
 
 [Here](https://github.com/teacher-mrdv/ict-g2-22/tree/main/python) you will find code showing how we take our initial steps learning the Python v.3 programming language. 
 
-We start with code to create simple shapes with the **Python turtle**. This is part of topic 6.4 of the ICT syllabus and gives us a great excuse to get into programming essential concepts.
+We start with code to create simple shapes with the [**Python turtle**](https://github.com/teacher-mrdv/ict-g2-22/tree/main/python/turtle). This is part of topic 6.4 of the ICT syllabus and gives us a great excuse to get into programming essential concepts.
