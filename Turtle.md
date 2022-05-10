@@ -28,3 +28,5 @@ for s in range(sides):
     bob.right(360/sides)
 ```
 If you dig deepen in this repository, you will find further examples of a 5 point star and a spiral. Think of other shapes and how to draw them, like rectangles, different types of triangles, circles, and perhaps drawing your name on the screen with the turtle?
+
+Back [Home](https://github.com/teacher-mrdv/ict-g2-22/wiki)?
