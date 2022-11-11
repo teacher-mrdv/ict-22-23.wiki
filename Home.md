@@ -1,6 +1,8 @@
 # Welcome to the ict-g2-22 wiki!
 
-This [github repository](https://github.com/teacher-mrdv/ict-22-23/) contains code relevant to IGCSE ICT (year 10, G2) and a very quick introduction to Python programming we do at the end of the school year.
+This [github repository](https://github.com/teacher-mrdv/ict-22-23/) contains code relevant to IGCSE ICT (G1, G2) and a very quick introduction to Python programming we do at the end of our school year.
+
+Get the [Web authoring](https://github.com/teacher-mrdv/ict-22-23/tree/main/webauthoring) example web site code (HTML, CSS). This is related to the practical aspect of unit 21 of the IGCSE coursebook/textbook/syllabus.
 
 [Here](https://github.com/teacher-mrdv/ict-22-23/tree/main/python) you will find code showing how we take our initial steps learning the Python v.3 programming language. 
 
