@@ -1,4 +1,4 @@
-# Welcome to the ict-g2-22 wiki!
+# Welcome to the ict-22-23 wiki!
 
 This [github repository](https://github.com/teacher-mrdv/ict-22-23/) contains code relevant to IGCSE ICT (G1, G2) and a very quick introduction to Python programming we do at the end of our school year.
 
